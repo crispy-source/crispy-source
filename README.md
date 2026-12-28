@@ -6,7 +6,7 @@
 
 I like building practical tools close to the system — mostly **C++20**, **WebAssembly**, and **TypeScript**. Currently focused on shipping complete projects, learning algorithms, and contributing to open source.
 
-> **Open to Summer 2027 internships** (Bucharest / Remote) · [LinkedIn](https://www.linkedin.com/in/cristian-george-chiratcu-37080a444/) · [cristiangeorge.ch@gmail.com](mailto:cristiangeorge.ch@gmail.com)
+> **Open to Summer 2027 internships** (Bucharest / Remote) · [LinkedIn](https://www.linkedin.com/in/cristian-george-chiratcu/) · [cristiangeorge.ch@gmail.com](mailto:cristiangeorge.ch@gmail.com)
 
 ---
 

@@ -1,4 +1,6 @@
-# Cristian-George Chiratcu
+<p align="center">
+  <img src="assets/welcome.svg" alt="Welcome!" width="100%">
+</p>
 
 1st-year **Computer Science & Information Technology (CTI)** student at the **University of Bucharest (FMI)**.
 

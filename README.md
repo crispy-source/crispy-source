@@ -23,5 +23,5 @@ I like building practical tools close to the system — mostly **C++20**, **WebA
 
 ### Stack
 
-**Languages:** C++20, TypeScript, Python, Linux  
+**Languages:** C++20, TypeScript, Python  
 **Tools & Web:** WebAssembly, Playwright, Git, Linux
